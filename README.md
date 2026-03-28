@@ -1,8 +1,8 @@
 # OSS Capstone Project: The Open Source Audit
 
-**Name:** Rachit B. Sharma  
-**Reg No:** 24BCE10069  
-**Slot:** E11  
+**Name:** Udit Sharma 
+**Reg No:** 24BCE11124
+**Slot:** B22
 **Course:** Open Source Software  
 **College:** VIT Bhopal University 
 
